@@ -1,0 +1,6478 @@
+{
+  "NCN100": {
+    "name": "Practices for Comprehensive Wellbeing",
+    "ltp": null,
+    "credits": {
+      "value": 1,
+      "raw": 1
+    },
+    "discipline": "All",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "NCN"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "NC",
+      "nature": "N",
+      "level_digit": "1"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "NCN101": {
+    "name": "NATIONAL SERVICE SCHEME",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "1 to 4",
+      "range": [
+        1.0,
+        4.0
+      ]
+    },
+    "discipline": "All",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "NCN"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "NC",
+      "nature": "N",
+      "level_digit": "1"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "NCN102": {
+    "name": "National Sports Organization",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "1 to 4",
+      "range": [
+        1.0,
+        4.0
+      ]
+    },
+    "discipline": "All",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "NCN"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "NC",
+      "nature": "N",
+      "level_digit": "1"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "BML511": {
+    "name": "Physiology",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 2,
+      "raw": 2
+    },
+    "discipline": "BSBM",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "BML512": {
+    "name": "Molecular Biology",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "BSBM",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "BML513": {
+    "name": "Biochemistry",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 2,
+      "raw": 2
+    },
+    "discipline": "BSBM",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "BML514": {
+    "name": "Evolutionary principles in Health and Diseases",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "BSBM",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "BML615": {
+    "name": "Biomaterials Science and Engineering",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "BSBM",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "BML515": {
+    "name": "Principles of Epidemiology and Public Health",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "BSBM",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "BMP581": {
+    "name": "Bioengineering Lab 1",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 1,
+      "raw": 1
+    },
+    "discipline": "BSBM",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "P",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "BML617": {
+    "name": "Biomedical imaging and signal analysis",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "BSBM",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "BMP501": {
+    "name": "Biomedical Engineering Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 1,
+      "raw": 1
+    },
+    "discipline": "BSBM",
+    "programs": [],
+    "semesters": [],
+    "categories": [],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "P",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "BMT799": {
+    "name": "MTech Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 15,
+      "raw": 15
+    },
+    "discipline": "BSBM",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "T",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "BMT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "BSBM",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "BMT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "12 to 15",
+      "range": [
+        12.0,
+        15.0
+      ]
+    },
+    "discipline": "BSBM",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "BM",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MAL403/IC105": {
+    "name": "Probability and Statistics",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "CS&DS&EE&ECE&MT&MA",
+    "programs": [
+      "BTech",
+      "MSc"
+    ],
+    "semesters": [
+      "3",
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CS499": {
+    "name": "Thesis (BTech)",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "6 to 12",
+      "range": [
+        6.0,
+        12.0
+      ]
+    },
+    "discipline": "CSE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "CS799": {
+    "name": "Thesis (PhD) Old",
+    "ltp": null,
+    "credits": {
+      "value": 30,
+      "raw": 30
+    },
+    "discipline": "CSE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "CSL301": {
+    "name": "Operating Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "CSE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSL302": {
+    "name": "Compiler Design",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "CSE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSP352": {
+    "name": "AI-AUGMENTED SOFTWARE DEVELOPMENT",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 4.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CSE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "CSL502": {
+    "name": "Foundation of Computer Science",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CSE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSL503": {
+    "name": "Computer Systems Engineering",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CSE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSL605": {
+    "name": "Computer Networks and Cyber Security",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CSE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSL622": {
+    "name": "Quantum Computing for Computer Scientists",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CSE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "CSP203": {
+    "name": "Software Tool & Technologies Lab",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 4.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CSE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "P",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSQ401": {
+    "name": "BTech Project - I",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 6.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CSE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "7"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "Q",
+      "level_digit": "4"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "DSL501": {
+    "name": "Machine Learning",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "DS",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CST895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "CSE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "CST899": {
+    "name": "Thesis (PhD) New",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "CSE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "DS499": {
+    "name": "Thesis (BTech)",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "6 to 12",
+      "range": [
+        6.0,
+        12.0
+      ]
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "DS799": {
+    "name": "Thesis (PhD) Old",
+    "ltp": null,
+    "credits": {
+      "value": 30,
+      "raw": 30
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "DSL201": {
+    "name": "Mathematical Foundations for Data Science",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "DS",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "DSL502": {
+    "name": "Basic Mathematics for Data Science and Artificial Intelligence",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "DS",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "DSP505": {
+    "name": "Programming Lab for Data Science and Artificial Intelligence",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 2,
+      "raw": 2
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "DS",
+      "nature": "P",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "DSL608": {
+    "name": "Reinforcement Learning",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "DS",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "DSP301": {
+    "name": "AI and ML Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "DS",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSL606": {
+    "name": "Advance Data Structure and Algorithms",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CSE & DSAI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "DSQ402": {
+    "name": "BTech Project - II",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 6.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "7"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "DS",
+      "nature": "Q",
+      "level_digit": "4"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CST799": {
+    "name": "Thesis (MTech)",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "CSE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "T",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "DST895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "DS",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "DST899": {
+    "name": "Thesis (PhD) New",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "DS",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "DSL504/DS504": {
+    "name": "Natural Language Processing",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": null,
+      "raw": "4/6"
+    },
+    "discipline": "CSE - DSAI/MT",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "DST799": {
+    "name": "Thesis (MTech)",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "CSE - DSAI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "DS",
+      "nature": "T",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSL304": {
+    "name": "Artificial Intelligence",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "CSE & DSAI & MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSL201/MAL503": {
+    "name": "Discrete Mathematics",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "CSE & DSAI/MA",
+    "programs": [
+      "BTech",
+      "MSc"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSL202/MAL504": {
+    "name": "Data Structures",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "CSE & DSAI/MA",
+    "programs": [
+      "BTech",
+      "MSc"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSL303/MAL505": {
+    "name": "Database Management Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "CSE & DSAI/MA",
+    "programs": [
+      "BTech",
+      "MSc"
+    ],
+    "semesters": [
+      "5",
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSL100/MAL400": {
+    "name": "Introduction to programming",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 4.5,
+      "raw": 4.5
+    },
+    "discipline": "CSE/MA",
+    "programs": [
+      "BTech",
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "IC",
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CSL559": {
+    "name": "COMPUTER SYSTEMS DESIGN",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "CSE/MT",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CS",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "CY799": {
+    "name": "Thesis (PhD) Old",
+    "ltp": null,
+    "credits": {
+      "value": 30,
+      "raw": 30
+    },
+    "discipline": "CY",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "CYL010": {
+    "name": "Chemistry-1",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "CY",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "Prep"
+    ],
+    "categories": [
+      "Prep"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "0"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYP011": {
+    "name": "Chemistry Lab-I",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "CY",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "Prep"
+    ],
+    "categories": [
+      "Prep"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "P",
+      "level_digit": "0"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYL100": {
+    "name": "Applied Chemistry",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "IC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "1"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYL101": {
+    "name": "Environmental Science",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 1,
+      "raw": 1
+    },
+    "discipline": "CY",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "IC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "1"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYL400": {
+    "name": "Chemical Kinetics and Surface Science",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "4"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYL401": {
+    "name": "Coordination Chemistry",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "4"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYL500": {
+    "name": "Quantum Chemistry",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYL501": {
+    "name": "Stereochemistry and Reaction Mechanism",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYL509": {
+    "name": "Molecular Spectroscopy and Computational Chemistry",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "CYL600": {
+    "name": "Advanced Organic Chemistry",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYL601": {
+    "name": "Organometallic Chemistry",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYL609": {
+    "name": "Electron Paramagnetic Resonance (EPR) Spectroscopy and its Applications",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "CYL608": {
+    "name": "Density Functional Theory",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "CYP102": {
+    "name": "Chemistry Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "CY",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "IC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "P",
+      "level_digit": "1"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYP502": {
+    "name": "Organic and Inorganic Laboratory",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 6.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "P",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYP503": {
+    "name": "Physical and Computational Laboratory",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 6.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "P",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYT699": {
+    "name": "MSc Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 6,
+      "raw": 6
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "T",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "CYT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "CY",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "CYT899": {
+    "name": "Thesis (PhD) New",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "CY",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "CY",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "IC103": {
+    "name": "Material chemistry I",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 2,
+      "raw": 2
+    },
+    "discipline": "CY",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "IC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL202": {
+    "name": "Signals and Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL201": {
+    "name": "Digital Design",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECP304": {
+    "name": "Analog Electronics Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECP301": {
+    "name": "Communication Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECT799": {
+    "name": "Thesis (MTech)",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "ECE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "T",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "ECE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECT899": {
+    "name": "Thesis (PhD)",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "ECE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "ECL302": {
+    "name": "Electromagnetic Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL303": {
+    "name": "Control System Engineering",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL204": {
+    "name": "Network Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL301": {
+    "name": "Digital Communication",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECP305": {
+    "name": "Digital Electronics Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 1,
+      "raw": 1
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL304": {
+    "name": "Analog Electronics Circuits",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL203": {
+    "name": "Introduction to Electronics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL573": {
+    "name": "Advanced Communication Systems",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE - CSP",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL570": {
+    "name": "Matrix Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE - CSP",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL572": {
+    "name": "Advanced Topics in Signal Processing",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE - CSP",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL571": {
+    "name": "Random Variables and Stochastic Processes",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE - CSP",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECP541": {
+    "name": "VLSI Design Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "ECE - VLSI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "P",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL530": {
+    "name": "Semiconductor Device Modeling",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE - VLSI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL551": {
+    "name": "CMOS Analog IC Design",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE - VLSI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL503": {
+    "name": "Digital Integrated Circuit Design",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE - VLSI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "ECP540": {
+    "name": "Microfabrication Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "ECE - VLSI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "P",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "ECL504": {
+    "name": "Semiconductor Devices",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ECE (Old)",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EC",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EE499": {
+    "name": "Thesis (BTech)",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "6 to 12",
+      "range": [
+        6.0,
+        12.0
+      ]
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "EE799": {
+    "name": "Thesis (PhD) Old",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "24 to 30",
+      "range": [
+        24.0,
+        30.0
+      ]
+    },
+    "discipline": "EE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "EV799": {
+    "name": "Thesis (PhD) Old",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "24 to 30",
+      "range": [
+        24.0,
+        30.0
+      ]
+    },
+    "discipline": "EE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "EEL202": {
+    "name": "Analog Circuits",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEL203": {
+    "name": "Digital Circuits",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 2,
+      "raw": 2
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEL204": {
+    "name": "Engineering Electromagnetics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEL301": {
+    "name": "Electrical Machines-II",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 2,
+      "raw": 2
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEL303": {
+    "name": "Power Electronics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEL505": {
+    "name": "MACHINE LEARNING FUNDAMENTALS FOR SENSING APPLICATIONS",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "EEL524": {
+    "name": "Computer Aided Power System Analysis",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": null,
+      "raw": "3/6"
+    },
+    "discipline": "EE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "EEP304": {
+    "name": "Sensor Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEP305": {
+    "name": "Power System Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEQ401": {
+    "name": "Minor Project",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "7"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "Q",
+      "level_digit": "4"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EET799": {
+    "name": "Thesis (MTech)",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "EE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "T",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EET899": {
+    "name": "Thesis (PhD) New",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "EE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "EET895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "EE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "EEP501": {
+    "name": "Control Systems Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "EE - CI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "P",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEP502": {
+    "name": "Sensors and Instrumentation Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "EE - CI",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "P",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEL601": {
+    "name": "Advanced Control Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "EE - CI & MT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EVL501": {
+    "name": "Introduction to EV and HEV",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "EE - EVT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EV",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EVL503": {
+    "name": "Motor Drives",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "EE - EVT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EV",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEL521": {
+    "name": "Renewable and Distributed Energy Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "EE - PSPE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEL621": {
+    "name": "Advanced Power Electronics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "EE - PSPE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEL201": {
+    "name": "Circuit and System",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "EE & MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "EE",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "EEL302/MT301": {
+    "name": "Digital Control",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "EE & MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "LA799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "6 to 30",
+      "range": [
+        6.0,
+        30.0
+      ]
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL225/LA360": {
+    "name": "Self and Society in Modern India",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": null,
+      "raw": "2/2"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL010": {
+    "name": "English-I",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "Prep"
+    ],
+    "categories": [
+      "Prep"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "0"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "LAL100": {
+    "name": "Introduction to Communication Skills",
+    "ltp": {
+      "l": 1.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 2,
+      "raw": 2
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "LA",
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "1"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "LAL201": {
+    "name": "Microeconomics",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 1,
+      "raw": 1
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL221/LA302": {
+    "name": "Indian Writing in English",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": null,
+      "raw": "2/4"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL252/LA252": {
+    "name": "Introduction to Stress and Coping",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": null,
+      "raw": "2/4"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL301": {
+    "name": "Econometrics I",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL320": {
+    "name": "INTRODUCTION TO PSYCHOLOGY - I",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL621": {
+    "name": "Applied Econometrics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL622": {
+    "name": "Advanced Macroeconomics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL721": {
+    "name": "Development Economics-Theory and Policies",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL722": {
+    "name": "Current Economic Issues",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL731": {
+    "name": "ADVANCED POSITIVE PSYCHOLOGY",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL732": {
+    "name": "POSITIVE ORGANIZATIONAL BEHAVIOUR",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL734": {
+    "name": "Allied Health Studies",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAL735": {
+    "name": "Culture and The Study of Human Strengths",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "L",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAN102": {
+    "name": "Speaking and Writing Skills",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "LA",
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "N",
+      "level_digit": "1"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "LAT795": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "T",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "LAT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "3 to 12",
+      "range": [
+        3.0,
+        12.0
+      ]
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "LA",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MA799": {
+    "name": "Thesis (PhD) Old",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "6 to 30",
+      "range": [
+        6.0,
+        30.0
+      ]
+    },
+    "discipline": "MA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MAL010": {
+    "name": "Mathematics-I",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "MA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "Prep"
+    ],
+    "categories": [
+      "Prep"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "L",
+      "level_digit": "0"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MAL100": {
+    "name": "Mathematics-I",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "MA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "IC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "L",
+      "level_digit": "1"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MAL401": {
+    "name": "Linear Algebra",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MA",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "L",
+      "level_digit": "4"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MAL402": {
+    "name": "Real Analysis",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.5,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.5,
+      "raw": 3.5
+    },
+    "discipline": "MA",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "L",
+      "level_digit": "4"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MAL404": {
+    "name": "Modern Algebra",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MA",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "L",
+      "level_digit": "4"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MAL511": {
+    "name": "Additive Nunber Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MAL512": {
+    "name": "Partial Differential Equations",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MAL521": {
+    "name": "Measure Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MAL600": {
+    "name": "Introduction to Spectral Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MAL601": {
+    "name": "Operator Theory I",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MAL603": {
+    "name": "Martingale Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MAT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "MA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MAT899": {
+    "name": "Thesis (PhD) New",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "12 to 15",
+      "range": [
+        12.0,
+        15.0
+      ]
+    },
+    "discipline": "MA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MA",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "ME499": {
+    "name": "Thesis (BTech)",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "6 to 12",
+      "range": [
+        6.0,
+        12.0
+      ]
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MEL211": {
+    "name": "Thermodynamics",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MEL313/ME213": {
+    "name": "Heat and Mass Transfer",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.5,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.5,
+      "raw": 3.5
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MEL351": {
+    "name": "Machining and Machine Tools",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MEP371": {
+    "name": "Thermal and Fluid Engineering Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MEP381": {
+    "name": "Manufacturing and Metrology Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MET799": {
+    "name": "Thesis (MTech)",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "ME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "T",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "ME799": {
+    "name": "Thesis (PhD) Old",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "6 to 30",
+      "range": [
+        6.0,
+        30.0
+      ]
+    },
+    "discipline": "ME",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MET895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "ME",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MET899": {
+    "name": "Thesis (PhD) New",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "ME",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MEL414/ME514": {
+    "name": "Internal Combustion Engine",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MEL554": {
+    "name": "Non-Conventional Machining",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MEL502": {
+    "name": "Design of Experiments",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MEL617/ME613": {
+    "name": "Microfluidics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MEL624": {
+    "name": "Energy Conservation and Management",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MEL636": {
+    "name": "Structural Dynamics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MEL655/ME652": {
+    "name": "Automation",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MEL652": {
+    "name": "Advances in Forming and Welding",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MEL659/ME659": {
+    "name": "Advanced Materials and Processing",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MEL631": {
+    "name": "Continuum Mechanics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME - DM",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MEL501": {
+    "name": "Advanced Engineering Mathematics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME - DM & TF",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MEL611": {
+    "name": "Advanced Fluid Mechanics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME - TF",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MEL612": {
+    "name": "Conduction and Radiation Heat Transfer",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME - TF",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MEL231": {
+    "name": "Engineering Mechanics",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME & MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MEL333/ME334": {
+    "name": "Design of Machine Elements",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.5,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.5,
+      "raw": 3.5
+    },
+    "discipline": "ME & MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MEL251": {
+    "name": "Casting, Forming and Welding",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "ME/MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "ME",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MML201": {
+    "name": "Thermodynamics of Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MML202": {
+    "name": "Structure of Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MML204/ME151": {
+    "name": "Properties and Phase transformation of Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MML205": {
+    "name": "Principle of Extractive Metallurgy",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MML301": {
+    "name": "Materials Characterization-Spectroscopy and other analytical tool",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MML302": {
+    "name": "Iron and Steel Making",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MML303": {
+    "name": "Polymeric Materials and Engineering",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MMP301": {
+    "name": "Computational Materials Science and Engineering Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 1,
+      "raw": 1
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MMP302": {
+    "name": "Industrial Exposure to Metals Processing",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 1,
+      "raw": 1
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MMP303": {
+    "name": "Metallurgical/Metallography Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "P",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MML501": {
+    "name": "Characterization and Testing of Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MML502": {
+    "name": "Thermodynamics and Phase Equilibria",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MML504": {
+    "name": "Materials Synthesis and Processing",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MMP510": {
+    "name": "Materials Synthesis and Characterization Laboratory",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "MSME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "P",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MMT799": {
+    "name": "Thesis (MTech) New",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "3 to 12",
+      "range": [
+        3.0,
+        12.0
+      ]
+    },
+    "discipline": "MSME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "T",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MMT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "MSME",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MMT899": {
+    "name": "Thesis (PhD) New",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "MSME",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MML558": {
+    "name": "Machine Learning for Materials Engineering",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MML559": {
+    "name": "Structure and Property of Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MML560": {
+    "name": "Nanomaterials: Characterization and Applications",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MML562": {
+    "name": "Energy Materials and Devices",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MSME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MM",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MT799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "6 to 30",
+      "range": [
+        6.0,
+        30.0
+      ]
+    },
+    "discipline": "MT",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MTT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "MT",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MT",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MTL201/MT201": {
+    "name": "Fluid Power System",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MTL203": {
+    "name": "Circuit and System",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MT",
+      "nature": "L",
+      "level_digit": "2"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MTL301": {
+    "name": "Fundamental of Robotics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "5"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MT",
+      "nature": "L",
+      "level_digit": "3"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MTL501": {
+    "name": "Fundamental of Mechatronics",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "MT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MT",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MTL561/MT561": {
+    "name": "Unmanned Aerial Vehicle-I",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": null,
+      "raw": "4/6"
+    },
+    "discipline": "MT",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "MTQ401": {
+    "name": "Minor Project",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "7"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MT",
+      "nature": "Q",
+      "level_digit": "4"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MTT799": {
+    "name": "MTech Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 12,
+      "raw": 12
+    },
+    "discipline": "MT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MT",
+      "nature": "T",
+      "level_digit": "7"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "MTT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 12,
+      "raw": 12
+    },
+    "discipline": "MT",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "MT",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "PH799": {
+    "name": "Thesis (PhD) Old",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "6 to 30",
+      "range": [
+        6.0,
+        30.0
+      ]
+    },
+    "discipline": "PH",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "PHL010": {
+    "name": "Physics-1",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "PH",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "Prep"
+    ],
+    "categories": [
+      "IC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "0"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "PHP011": {
+    "name": "Physics Lab-I",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "PH",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "Prep"
+    ],
+    "categories": [
+      "IC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "P",
+      "level_digit": "0"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "PHL101": {
+    "name": "Physics for Engineers",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4,
+      "raw": 4
+    },
+    "discipline": "PH",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "IC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "1"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "PHL403": {
+    "name": "Mathematical Physics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "4"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "PHL404": {
+    "name": "Electronics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "4"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "PHL501": {
+    "name": "Classical Mechanics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "PHL502": {
+    "name": "Quantum Mechanics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "PHL601": {
+    "name": "Computational Physics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "PHL602": {
+    "name": "Astrophysics and Cosmology",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "PHL603": {
+    "name": "Quantum Field Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "PHL609": {
+    "name": "Advanced quantum mechanics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "PHL612": {
+    "name": "Fundamentals of Nanoscience and Nanotechnology",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "PHL613": {
+    "name": "Quantum Materials and Devices: Fundamentals and Applications",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "PHP102": {
+    "name": "Physics Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": 1.5
+    },
+    "discipline": "PH",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "IC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "P",
+      "level_digit": "1"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "PHL505": {
+    "name": "Electrodynamics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "L",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "PHP506": {
+    "name": "Electronics Laboratory",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 6.0
+    },
+    "credits": {
+      "value": 3,
+      "raw": 3
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "1"
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "P",
+      "level_digit": "5"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "PHT699": {
+    "name": "Thesis (MSc )",
+    "ltp": null,
+    "credits": {
+      "value": 6,
+      "raw": 6
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      "3"
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "T",
+      "level_digit": "6"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "V3 list"
+  },
+  "PHT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0,
+      "raw": 0
+    },
+    "discipline": "PH",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  },
+  "PHT899": {
+    "name": "Thesis (PhD) New",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": "9 to 12",
+      "range": [
+        9.0,
+        12.0
+      ]
+    },
+    "discipline": "PH",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": true,
+      "discipline_prefix": "PH",
+      "nature": "T",
+      "level_digit": "8"
+    },
+    "placeholder_pending_approval": false,
+    "semester_source": "not in V3 (see grid mapping in handover)"
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "L-101": {
+    "capacity": 150,
+    "aliases": [
+      "L-101"
+    ],
+    "normalized_aliases": [
+      "L101"
+    ]
+  },
+  "L-102": {
+    "capacity": 150,
+    "aliases": [
+      "L-102"
+    ],
+    "normalized_aliases": [
+      "L102"
+    ]
+  },
+  "L-103": {
+    "capacity": 120,
+    "aliases": [
+      "L-103"
+    ],
+    "normalized_aliases": [
+      "L103"
+    ]
+  },
+  "L-104": {
+    "capacity": 120,
+    "aliases": [
+      "L-104"
+    ],
+    "normalized_aliases": [
+      "L104"
+    ]
+  },
+  "L-105": {
+    "capacity": 150,
+    "aliases": [
+      "L-105"
+    ],
+    "normalized_aliases": [
+      "L105"
+    ]
+  },
+  "L-106": {
+    "capacity": 150,
+    "aliases": [
+      "L-106"
+    ],
+    "normalized_aliases": [
+      "L106"
+    ]
+  },
+  "L-201": {
+    "capacity": 150,
+    "aliases": [
+      "L-201"
+    ],
+    "normalized_aliases": [
+      "L201"
+    ]
+  },
+  "L-202": {
+    "capacity": 150,
+    "aliases": [
+      "L-202"
+    ],
+    "normalized_aliases": [
+      "L202"
+    ]
+  },
+  "L-203": {
+    "capacity": 120,
+    "aliases": [
+      "L-203"
+    ],
+    "normalized_aliases": [
+      "L203"
+    ]
+  },
+  "L-204": {
+    "capacity": 120,
+    "aliases": [
+      "L-204"
+    ],
+    "normalized_aliases": [
+      "L204"
+    ]
+  },
+  "L-205": {
+    "capacity": 150,
+    "aliases": [
+      "L-205"
+    ],
+    "normalized_aliases": [
+      "L205"
+    ]
+  },
+  "L-206": {
+    "capacity": 150,
+    "aliases": [
+      "L-206"
+    ],
+    "normalized_aliases": [
+      "L206"
+    ]
+  },
+  "ED-1 203/204": {
+    "capacity": 150,
+    "aliases": [
+      "ED-1 203",
+      "ED-1 203/204",
+      "ED-1 204"
+    ],
+    "normalized_aliases": [
+      "ED1203",
+      "ED1203204",
+      "ED1204"
+    ]
+  },
+  "ED-2 210/211": {
+    "capacity": 150,
+    "aliases": [
+      "ED-2 210",
+      "ED-2 210/211",
+      "ED-2 211"
+    ],
+    "normalized_aliases": [
+      "ED2210",
+      "ED2210211",
+      "ED2211"
+    ]
+  },
+  "ED-1 212/213": {
+    "capacity": 120,
+    "aliases": [
+      "ED-1 212",
+      "ED-1 212/213",
+      "ED-1 213"
+    ],
+    "normalized_aliases": [
+      "ED1212",
+      "ED1212213",
+      "ED1213"
+    ]
+  },
+  "ED-2 212/213": {
+    "capacity": 120,
+    "aliases": [
+      "ED-2 212",
+      "ED-2 212/213",
+      "ED-2 213"
+    ],
+    "normalized_aliases": [
+      "ED2212",
+      "ED2212213",
+      "ED2213"
+    ]
+  },
+  "ED-1 201/202": {
+    "capacity": 120,
+    "aliases": [
+      "ED-1 201",
+      "ED-1 201/202",
+      "ED-1 202"
+    ],
+    "normalized_aliases": [
+      "ED1201",
+      "ED1201202",
+      "ED1202"
+    ]
+  },
+  "L-207": {
+    "capacity": 120,
+    "aliases": [
+      "L-207"
+    ],
+    "normalized_aliases": [
+      "L207"
+    ]
+  },
+  "L-208": {
+    "capacity": 120,
+    "aliases": [
+      "L-208"
+    ],
+    "normalized_aliases": [
+      "L208"
+    ]
+  },
+  "L-209 (LH300)": {
+    "capacity": 310,
+    "aliases": [
+      "L-209",
+      "L-209 (LH300)",
+      "LH300"
+    ],
+    "normalized_aliases": [
+      "L209",
+      "L209LH300",
+      "LH300"
+    ]
+  },
+  "SD-1 110/111": {
+    "capacity": 120,
+    "aliases": [
+      "SD-1 110",
+      "SD-1 110/111",
+      "SD-1 111"
+    ],
+    "normalized_aliases": [
+      "SD1110",
+      "SD1110111",
+      "SD1111"
+    ]
+  },
+  "SD-1 208/209": {
+    "capacity": 120,
+    "aliases": [
+      "SD-1 208",
+      "SD-1 208/209",
+      "SD-1 209"
+    ],
+    "normalized_aliases": [
+      "SD1208",
+      "SD1208209",
+      "SD1209"
+    ]
+  },
+  "SD-1 212/213": {
+    "capacity": 120,
+    "aliases": [
+      "SD-1 212",
+      "SD-1 212/213",
+      "SD-1 213"
+    ],
+    "normalized_aliases": [
+      "SD1212",
+      "SD1212213",
+      "SD1213"
+    ]
+  },
+  "SD-2 202/203": {
+    "capacity": 120,
+    "aliases": [
+      "SD-2 202",
+      "SD-2 202/203",
+      "SD-2 203"
+    ],
+    "normalized_aliases": [
+      "SD2202",
+      "SD2202203",
+      "SD2203"
+    ]
+  },
+  "SD-2 206/207": {
+    "capacity": 120,
+    "aliases": [
+      "SD-2 206",
+      "SD-2 206/207",
+      "SD-2 207"
+    ],
+    "normalized_aliases": [
+      "SD2206",
+      "SD2206207",
+      "SD2207"
+    ]
+  },
+  "ED-1 207/208": {
+    "capacity": 120,
+    "aliases": [
+      "ED-1 207",
+      "ED-1 207/208",
+      "ED-1 208"
+    ],
+    "normalized_aliases": [
+      "ED1207",
+      "ED1207208",
+      "ED1208"
+    ]
+  },
+  "ED-2 201/202": {
+    "capacity": 120,
+    "aliases": [
+      "ED-2 201",
+      "ED-2 201/202",
+      "ED-2 202"
+    ],
+    "normalized_aliases": [
+      "ED2201",
+      "ED2201202",
+      "ED2202"
+    ]
+  },
+  "ED-2 206/207": {
+    "capacity": 120,
+    "aliases": [
+      "ED-2 206",
+      "ED-2 206/207",
+      "ED-2 207"
+    ],
+    "normalized_aliases": [
+      "ED2206",
+      "ED2206207",
+      "ED2207"
+    ]
+  }
+}

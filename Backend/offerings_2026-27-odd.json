@@ -1,0 +1,2921 @@
+{
+  "NCN100": {
+    "status": "confirmed",
+    "instructor": "Dr. Pawan Kumar Mishra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "NCN101": {
+    "status": "confirmed",
+    "instructor": "Dr. Krishna Murari",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "NCN102": {
+    "status": "confirmed",
+    "instructor": "Dr. Pawan Kumar Mishra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "BML511": {
+    "status": "confirmed",
+    "instructor": "DPGC_BSBM",
+    "venue": {
+      "lecture": {
+        "status": "TBA"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "BML512": {
+    "status": "confirmed",
+    "instructor": "Dr. Arun Kumar Upadhyay",
+    "venue": {
+      "lecture": {
+        "slot_code": "D",
+        "venue": "L-103"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "BML513": {
+    "status": "confirmed",
+    "instructor": "Dr. Ashish Kumar Tripathi",
+    "venue": {
+      "lecture": {
+        "slot_code": "C12",
+        "venue": "L-103"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "BML514": {
+    "status": "declared",
+    "instructor": "Dr. Neetika Ahlawat",
+    "venue": {
+      "lecture": {
+        "slot_code": "K",
+        "venue": "L-103"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "BML615": {
+    "status": "declared",
+    "instructor": "Dr. Suchetan Pal",
+    "venue": {
+      "lecture": {
+        "slot_code": "J",
+        "venue": "SD-1 208/209"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "BML515": {
+    "status": "declared",
+    "instructor": "Dr. Henu Kumar Verma",
+    "venue": {
+      "lecture": {
+        "slot_code": "L",
+        "venue": "L103"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "BMP581": {
+    "status": "confirmed",
+    "instructor": "DPGC_BSBM",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "U23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "BML617": {
+    "status": "declared",
+    "instructor": "DPGC_BSBM",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "SD-1 208/209"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "BMP501": {
+    "status": "needs_review",
+    "instructor": "DPGC_BSBM",
+    "venue": {
+      "lecture": {
+        "status": "NA"
+      },
+      "tutorial": null,
+      "lab": {
+        "raw": "Dept"
+      }
+    }
+  },
+  "BMT799": {
+    "status": "confirmed",
+    "instructor": "DPGC_BSBM",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "BMT895": {
+    "status": "confirmed",
+    "instructor": "DPGC_BSBM",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "BMT899": {
+    "status": "confirmed",
+    "instructor": "DPGC_BSBM",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MAL403/IC105": {
+    "status": "confirmed",
+    "instructor": "Dr. Lakshmi Kanta Patra",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "L-209(LH300)"
+      },
+      "tutorial": {
+        "batches": [
+          {
+            "slot_code": "H3",
+            "venue": "Batch-1 L-201"
+          },
+          {
+            "raw": "Batch-2 L-202"
+          },
+          {
+            "raw": "Batch -3 L-205"
+          },
+          {
+            "raw": "Batch -4 L-206"
+          },
+          {
+            "raw": "Batch -5 L-207"
+          },
+          {
+            "raw": "Batch-6 L-208"
+          }
+        ]
+      },
+      "lab": null
+    }
+  },
+  "CS499": {
+    "status": "confirmed",
+    "instructor": "DUGC_CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CS799": {
+    "status": "confirmed",
+    "instructor": "DPGC_CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CSL301": {
+    "status": "confirmed",
+    "instructor": "Dr. SK Subidh Ali",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "L-101"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "O23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CSL302": {
+    "status": "confirmed",
+    "instructor": "Prof. Santosh Biswas",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "L-203"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "U23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CSP352": {
+    "status": "confirmed",
+    "instructor": "Dr. Amit Kumar Dhar",
+    "venue": {
+      "lecture": {
+        "slot_code": "D1",
+        "venue": "ED-1 203/204"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "P23 & T23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CSL502": {
+    "status": "confirmed",
+    "instructor": "Dr. Barun Gorain",
+    "venue": {
+      "lecture": {
+        "slot_code": "I",
+        "venue": "ED-1 201/202"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CSL503": {
+    "status": "confirmed",
+    "instructor": "Dr. SK Subidh Ali",
+    "venue": {
+      "lecture": {
+        "slot_code": "M12",
+        "venue": "ED-1 201/202"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "T23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CSL605": {
+    "status": "confirmed",
+    "instructor": "Dr. Anand M Baswade , Prof. Souradyuti Poul",
+    "venue": {
+      "lecture": {
+        "slot_code": "F23",
+        "venue": "L-103"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "O23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CSL622": {
+    "status": "declared",
+    "instructor": "Dr. Dhiman Saha",
+    "venue": {
+      "lecture": {
+        "slot_code": "L",
+        "venue": "ED-1 203/204"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "V23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CSP203": {
+    "status": "confirmed",
+    "instructor": "Dr. Anand M Baswade",
+    "venue": {
+      "lecture": {
+        "slot_code": "B1",
+        "venue": "L-204"
+      },
+      "tutorial": null,
+      "lab": {
+        "batches": [
+          {
+            "raw": "U12"
+          },
+          {
+            "slot_code": "S12",
+            "venue": "DEPT"
+          }
+        ]
+      }
+    }
+  },
+  "CSQ401": {
+    "status": "confirmed",
+    "instructor": "Dr. Dhiman Saha, Dr. Amit Kumar Dhar",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "batches": [
+          {
+            "raw": "T"
+          },
+          {
+            "slot_code": "R",
+            "venue": "DEPT"
+          }
+        ]
+      }
+    }
+  },
+  "DSL501": {
+    "status": "confirmed",
+    "instructor": "Dr. Rajesh Kumar Mundotiya",
+    "venue": {
+      "lecture": {
+        "slot_code": "I",
+        "venue": "ED-1 212/213"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "W23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CST895": {
+    "status": "confirmed",
+    "instructor": "DPGC_CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CST899": {
+    "status": "confirmed",
+    "instructor": "DPGC_CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "DS499": {
+    "status": "confirmed",
+    "instructor": "DUGC_CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "DS799": {
+    "status": "confirmed",
+    "instructor": "DPGC_CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "DSL201": {
+    "status": "confirmed",
+    "instructor": "Prof. Anil K Sao",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "ED-1 203/204"
+      },
+      "tutorial": {
+        "slot_code": "B2",
+        "venue": "ED-1 203/204"
+      },
+      "lab": null
+    }
+  },
+  "DSL502": {
+    "status": "confirmed",
+    "instructor": "Prof. Anil K Sao",
+    "venue": {
+      "lecture": {
+        "slot_code": "A12",
+        "venue": "ED-1 201/202"
+      },
+      "tutorial": {
+        "slot_code": "A3",
+        "venue": "ED-1 201/202"
+      },
+      "lab": null
+    }
+  },
+  "DSP505": {
+    "status": "confirmed",
+    "instructor": "Dr. Shivam Gupta",
+    "venue": {
+      "lecture": {
+        "slot_code": "B1",
+        "venue": "ED-1 212/213"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "R23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "DSL608": {
+    "status": "declared",
+    "instructor": "Dr. Rajesh Kumar Mundotiya",
+    "venue": {
+      "lecture": {
+        "slot_code": "B12",
+        "venue": "ED-2 210/211"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "S12",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "DSP301": {
+    "status": "confirmed",
+    "instructor": "Dr. Rajesh Kumar Mundotiya",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "S",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CSL606": {
+    "status": "confirmed",
+    "instructor": "Dr. I Vinod Kumar Reddy",
+    "venue": {
+      "lecture": {
+        "slot_code": "D",
+        "venue": "L-101"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "DSQ402": {
+    "status": "confirmed",
+    "instructor": "Dr. Dhiman Saha, Dr. Amit Kumar Dhar",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "batches": [
+          {
+            "raw": "V"
+          },
+          {
+            "slot_code": "P",
+            "venue": "DEPT"
+          }
+        ]
+      }
+    }
+  },
+  "CST799": {
+    "status": "confirmed",
+    "instructor": "DPGC_CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "DST895": {
+    "status": "confirmed",
+    "instructor": "DPGC_CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "DST899": {
+    "status": "confirmed",
+    "instructor": "DPGC_CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "DSL504/DS504": {
+    "status": "declared",
+    "instructor": "Dr. Soumajit Pramanik",
+    "venue": {
+      "lecture": {
+        "slot_code": "M",
+        "venue": "L-209(LH300)"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "O23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "DST799": {
+    "status": "confirmed",
+    "instructor": "DPGC_CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CSL304": {
+    "status": "confirmed",
+    "instructor": "Dr. Soumajit Pramanik",
+    "venue": {
+      "lecture": {
+        "slot_code": "F",
+        "venue": "ED-1 203/204"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "W23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CSL201/MAL503": {
+    "status": "confirmed",
+    "instructor": "Dr. Rishi Ranjan Singh",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "ED-1 203/204"
+      },
+      "tutorial": {
+        "slot_code": "B3",
+        "venue": "ED-1 203/204"
+      },
+      "lab": null
+    }
+  },
+  "CSL202/MAL504": {
+    "status": "confirmed",
+    "instructor": "Prof. Souradyuti Poul",
+    "venue": {
+      "lecture": {
+        "slot_code": "F12",
+        "venue": "L-101"
+      },
+      "tutorial": {
+        "slot_code": "F3",
+        "venue": "L101"
+      },
+      "lab": {
+        "slot_code": "O23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CSL303/MAL505": {
+    "status": "confirmed",
+    "instructor": "Dr. Amit Kumar Dhar",
+    "venue": {
+      "lecture": {
+        "slot_code": "D",
+        "venue": "L-102"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "Q12",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CSL100/MAL400": {
+    "status": "confirmed",
+    "instructor": "Dr. Vishwesh Jatala, Dr. Gagan Raj Gupta, Dr. Shivam Gupta",
+    "venue": {
+      "lecture": {
+        "batches": [
+          {
+            "slot_code": "A12",
+            "venue": "L-201 Batch -1"
+          },
+          {
+            "raw": "L-202 Batch -2"
+          },
+          {
+            "raw": "l205 Batch -3"
+          }
+        ]
+      },
+      "tutorial": {
+        "batches": [
+          {
+            "slot_code": "A3",
+            "venue": "Batch-1 L-201"
+          },
+          {
+            "raw": "Batch-2 L-202"
+          },
+          {
+            "raw": "Batch -3 L-205"
+          },
+          {
+            "raw": "Batch -4 L-206"
+          },
+          {
+            "raw": "Batch -5 L-207"
+          },
+          {
+            "raw": "Batch-6 L-208"
+          }
+        ]
+      },
+      "lab": {
+        "slot_code": "OWQSU",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CSL559": {
+    "status": "declared",
+    "instructor": "Dr. Gagan Raj Gupta",
+    "venue": {
+      "lecture": {
+        "slot_code": "K",
+        "venue": "L-209(LH300)"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "U23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CY799": {
+    "status": "confirmed",
+    "instructor": "DPGC_CY",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYL010": {
+    "status": "declared",
+    "instructor": "Dr. Suchetan Pal, Dr. Hemanta Kumar Kisan (IC)",
+    "venue": {
+      "lecture": {
+        "slot_code": "K",
+        "venue": "SD-1 110/111"
+      },
+      "tutorial": {
+        "slot_code": "X",
+        "venue": "SD-1 110/111"
+      },
+      "lab": null
+    }
+  },
+  "CYP011": {
+    "status": "declared",
+    "instructor": "Dr. Mehboob Alam (IC), Dr. Hemanta Kumar Kisan, Dr. Katchala Nanaji",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "S",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CYL100": {
+    "status": "confirmed",
+    "instructor": "Dr. Sanjib Banerjee (IC), Dr. Torsha Moitra",
+    "venue": {
+      "lecture": {
+        "slot_code": "D",
+        "venue": "L-209(LH300)"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYL101": {
+    "status": "confirmed",
+    "instructor": "Dr. Raghavender Medishetty",
+    "venue": {
+      "lecture": {
+        "slot_code": "E3",
+        "venue": "L-209(LH300)"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYL400": {
+    "status": "confirmed",
+    "instructor": "Dr. Satyajit Gupta",
+    "venue": {
+      "lecture": {
+        "slot_code": "D",
+        "venue": "SD-1 208/209"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYL401": {
+    "status": "confirmed",
+    "instructor": "Dr. Raghavender Medishetty",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "SD-1 212/213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYL500": {
+    "status": "confirmed",
+    "instructor": "Dr. Mehboob Alam",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "SD-1 212/213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYL501": {
+    "status": "confirmed",
+    "instructor": "Dr. Hemanta Kumar Kisan",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "SD-1 208/209"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYL509": {
+    "status": "declared",
+    "instructor": "Dr. Satyajit Gupta (IC), Dr. Torsha Moitra",
+    "venue": {
+      "lecture": {
+        "slot_code": "G",
+        "venue": "SD-1 208/209"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYL600": {
+    "status": "confirmed",
+    "instructor": "Dr. Ganapathy D",
+    "venue": {
+      "lecture": {
+        "slot_code": "F",
+        "venue": "SD-1 208/209"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYL601": {
+    "status": "confirmed",
+    "instructor": "Dr. Arup Mukherjee",
+    "venue": {
+      "lecture": {
+        "slot_code": "H",
+        "venue": "SD-1 208/209"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYL609": {
+    "status": "declared",
+    "instructor": "Dr. Ramasamy Mayilmurugan",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "SD-1 212/213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYL608": {
+    "status": "declared",
+    "instructor": "Dr. Torsha Moitra",
+    "venue": {
+      "lecture": {
+        "slot_code": "L",
+        "venue": "SD-1 208/209"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYP102": {
+    "status": "confirmed",
+    "instructor": "Dr. Rukmankesh (IC), Dr. Katchala Nanaji, Dr. Torsha Moitra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "OWQSU",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "CYP502": {
+    "status": "confirmed",
+    "instructor": "Dr. Raghavender Medishetty (IC), Dr. Ganapathy",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "batches": [
+          {
+            "raw": "Q"
+          },
+          {
+            "slot_code": "S",
+            "venue": "DEPT"
+          }
+        ]
+      }
+    }
+  },
+  "CYP503": {
+    "status": "confirmed",
+    "instructor": "Dr. Satyajit Gupta (IC), Dr. Suchetan Pal, Dr. Mehboob Alam, Dr. Torsha Moitra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "batches": [
+          {
+            "raw": "O"
+          },
+          {
+            "slot_code": "U",
+            "venue": "DEPT"
+          }
+        ]
+      }
+    }
+  },
+  "CYT699": {
+    "status": "confirmed",
+    "instructor": "DPGC_CY",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYT895": {
+    "status": "confirmed",
+    "instructor": "DPGC_CY",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "CYT899": {
+    "status": "confirmed",
+    "instructor": "DPGC_CY",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "IC103": {
+    "status": "confirmed",
+    "instructor": "Dr. Sanjib Banerjee",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECL202": {
+    "status": "confirmed",
+    "instructor": "Dr. Hathiram Nenavath",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "ED-1 201/202"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECL201": {
+    "status": "confirmed",
+    "instructor": "Dr. Karthikeyan E",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "L-102"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECP304": {
+    "status": "confirmed",
+    "instructor": "Dr. Nikhil Chander",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "O",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "ECP301": {
+    "status": "confirmed",
+    "instructor": "Dr. Sreejith T. V",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "Q",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "ECT799": {
+    "status": "confirmed",
+    "instructor": "DPGC_ECE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECT895": {
+    "status": "confirmed",
+    "instructor": "DPGC_ECE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECT899": {
+    "status": "confirmed",
+    "instructor": "DPGC_ECE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECL302": {
+    "status": "confirmed",
+    "instructor": "Dr. Aditya Singh",
+    "venue": {
+      "lecture": {
+        "slot_code": "F",
+        "venue": "L-102"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECL303": {
+    "status": "confirmed",
+    "instructor": "Dr. Arzad Alam Kherani",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "L-102"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECL204": {
+    "status": "confirmed",
+    "instructor": "Dr. Bitan Banerjee",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "L-103"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECL301": {
+    "status": "confirmed",
+    "instructor": "Dr. Bitan Banerjee",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "L-103"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECP305": {
+    "status": "confirmed",
+    "instructor": "Dr. Manish Pandey",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "U23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "ECL304": {
+    "status": "confirmed",
+    "instructor": "Dr. Nikhil Chander",
+    "venue": {
+      "lecture": {
+        "slot_code": "D",
+        "venue": "L-201"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECL203": {
+    "status": "confirmed",
+    "instructor": "Dr. Vivek Raghuwanshi",
+    "venue": {
+      "lecture": {
+        "slot_code": "F",
+        "venue": "L-104"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECL573": {
+    "status": "confirmed",
+    "instructor": "Dr. Arzad Alam Kherani",
+    "venue": {
+      "lecture": {
+        "slot_code": "I",
+        "venue": "ED-1 207/208"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "T12",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "ECL570": {
+    "status": "confirmed",
+    "instructor": "Dr. Hathiram Nenavath",
+    "venue": {
+      "lecture": {
+        "slot_code": "G",
+        "venue": "ED-1 207/208"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECL572": {
+    "status": "confirmed",
+    "instructor": "Dr. Karthikeyan E",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "L-104"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "Q23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "ECL571": {
+    "status": "confirmed",
+    "instructor": "Dr. Sreejith T. V",
+    "venue": {
+      "lecture": {
+        "slot_code": "D",
+        "venue": "L-104"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECP541": {
+    "status": "confirmed",
+    "instructor": "Dr. Manish Pandey",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "S",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "ECL530": {
+    "status": "confirmed",
+    "instructor": "Dr. Nitanshu Chauhan",
+    "venue": {
+      "lecture": {
+        "slot_code": "G",
+        "venue": "ED-1 212/213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECL551": {
+    "status": "confirmed",
+    "instructor": "Dr. Nitanshu Chauhan",
+    "venue": {
+      "lecture": {
+        "slot_code": "H",
+        "venue": "ED-1 201/202"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECL503": {
+    "status": "confirmed",
+    "instructor": "Dr. Vivek Raghuwanshi",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "L-104"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ECP540": {
+    "status": "confirmed",
+    "instructor": "Dr. Vivek Raghuwanshi, Dr. Manish Pandey",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "W",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "ECL504": {
+    "status": "confirmed",
+    "instructor": "Dr. Nitanshu Chauhan",
+    "venue": {
+      "lecture": {
+        "slot_code": "I",
+        "venue": "L-103"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EE499": {
+    "status": "confirmed",
+    "instructor": "DUGC_EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EE799": {
+    "status": "confirmed",
+    "instructor": "DPGC_EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EV799": {
+    "status": "confirmed",
+    "instructor": "DPGC_EVT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EEL202": {
+    "status": "confirmed",
+    "instructor": "Dr. Snehanjan Acharyya",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "L-104"
+      },
+      "tutorial": {
+        "slot_code": "E3",
+        "venue": "L-104"
+      },
+      "lab": null
+    }
+  },
+  "EEL203": {
+    "status": "confirmed",
+    "instructor": "Dr. Snehanjan Acharyya",
+    "venue": {
+      "lecture": {
+        "slot_code": "E12",
+        "venue": "L-105"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EEL204": {
+    "status": "confirmed",
+    "instructor": "DUGC_EE",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "ED-1 207/208"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EEL301": {
+    "status": "confirmed",
+    "instructor": "Dr. Lalit Kumar Sahu",
+    "venue": {
+      "lecture": {
+        "slot_code": "F23",
+        "venue": "ED-1 201/202"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EEL303": {
+    "status": "confirmed",
+    "instructor": "Dr. Shailendra",
+    "venue": {
+      "lecture": {
+        "slot_code": "D",
+        "venue": "ED-1 201/202"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EEL505": {
+    "status": "needs_review",
+    "instructor": null,
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "ED-2 210-211"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EEL524": {
+    "status": "declared",
+    "instructor": "Dr. Krishna Murari",
+    "venue": {
+      "lecture": {
+        "slot_code": "ED-1 212",
+        "venue": "213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EEP304": {
+    "status": "confirmed",
+    "instructor": "Dr. Avishek Adhikari",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "S",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "EEP305": {
+    "status": "confirmed",
+    "instructor": "Dr. Krishna Murari",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "U23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "EEQ401": {
+    "status": "confirmed",
+    "instructor": "Dr. Nitin Khanna",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "T",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "EET799": {
+    "status": "confirmed",
+    "instructor": "DPGC_EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EET899": {
+    "status": "confirmed",
+    "instructor": "DPGC_EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EET895": {
+    "status": "confirmed",
+    "instructor": "DPGC_EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EEP501": {
+    "status": "confirmed",
+    "instructor": "Dr. Sandeep Kumar Soni",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "U",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "EEP502": {
+    "status": "confirmed",
+    "instructor": "Dr. Snehanjan Acharyya",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "Q",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "EEL601": {
+    "status": "confirmed",
+    "instructor": "Dr. Sandeep Kumar Soni",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "L-203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EVL501": {
+    "status": "confirmed",
+    "instructor": "Dr. Lalit Kumar Sahu",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "ED-1 212/213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EVL503": {
+    "status": "confirmed",
+    "instructor": "Dr. Shashank Kurm, Dr. Shailendra",
+    "venue": {
+      "lecture": {
+        "slot_code": "I",
+        "venue": "L-104"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EEL521": {
+    "status": "confirmed",
+    "instructor": "Dr. Krishna Murari, Dr. Shashank Kurm",
+    "venue": {
+      "lecture": {
+        "slot_code": "J",
+        "venue": "ED-1 203/204"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EEL621": {
+    "status": "confirmed",
+    "instructor": "Dr. Shashank Kurm",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "L-207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "EEL201": {
+    "status": "confirmed",
+    "instructor": "Dr. Nitin Khanna, Dr. Sandeep Kumar Soni",
+    "venue": {
+      "lecture": {
+        "slot_code": "F",
+        "venue": "L-201"
+      },
+      "tutorial": {
+        "slot_code": "X",
+        "venue": "L-201"
+      },
+      "lab": null
+    }
+  },
+  "EEL302/MT301": {
+    "status": "confirmed",
+    "instructor": "Dr. Avishek Adhikari",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "L-102"
+      },
+      "tutorial": {
+        "slot_code": "X",
+        "venue": "L-102"
+      },
+      "lab": null
+    }
+  },
+  "LA799": {
+    "status": "confirmed",
+    "instructor": "DPGC_LA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL225/LA360": {
+    "status": "declared",
+    "instructor": "Dr. Ritika Verma",
+    "venue": {
+      "lecture": {
+        "slot_code": "L12",
+        "venue": "L-209(LH300)"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL010": {
+    "status": "declared",
+    "instructor": "Dr. Sruthi Vinayan",
+    "venue": {
+      "lecture": {
+        "slot_code": "D12",
+        "venue": "SD-1 110/111"
+      },
+      "tutorial": {
+        "slot_code": "D3",
+        "venue": "SD-1 110/111"
+      },
+      "lab": null
+    }
+  },
+  "LAL100": {
+    "status": "confirmed",
+    "instructor": "Dr. Sruthi Vinayan, Dr. Ritika Verma, Dr. Anubhav Pradhan",
+    "venue": {
+      "lecture": {
+        "batches": [
+          {
+            "slot_code": "G2",
+            "venue": "L-201"
+          },
+          {
+            "raw": "L-202"
+          },
+          {
+            "raw": "L-205"
+          }
+        ]
+      },
+      "tutorial": {
+        "batches": [
+          {
+            "slot_code": "G3",
+            "venue": "Batch-1 L-201"
+          },
+          {
+            "raw": "Batch-2 L-202"
+          },
+          {
+            "raw": "Batch -3 L-205"
+          },
+          {
+            "raw": "Batch -4 L-206"
+          },
+          {
+            "raw": "Batch -5 L-207"
+          },
+          {
+            "raw": "Batch-6 L-208"
+          }
+        ]
+      },
+      "lab": null
+    }
+  },
+  "LAL201": {
+    "status": "declared",
+    "instructor": "Dr. Rekha Ravindran",
+    "venue": {
+      "lecture": {
+        "batches": [
+          {
+            "slot_code": "H3",
+            "venue": "L-101"
+          },
+          {
+            "raw": "L-102"
+          }
+        ]
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL221/LA302": {
+    "status": "declared",
+    "instructor": "Dr. Anubhav Pradhan",
+    "venue": {
+      "lecture": {
+        "slot_code": "H12",
+        "venue": "SD-2 202/203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL252/LA252": {
+    "status": "declared",
+    "instructor": "Dr. Eslavath Rajkumar",
+    "venue": {
+      "lecture": {
+        "batches": [
+          {
+            "slot_code": "H12",
+            "venue": "L-201"
+          },
+          {
+            "raw": "L-202"
+          }
+        ]
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL301": {
+    "status": "declared",
+    "instructor": "Dr. Rekha Ravindran",
+    "venue": {
+      "lecture": {
+        "slot_code": "G",
+        "venue": "L-101"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL320": {
+    "status": "needs_review",
+    "instructor": "Dr. Anindita Ghosh",
+    "venue": {
+      "lecture": {
+        "slot_code": "G12",
+        "venue": "L-206"
+      },
+      "tutorial": {
+        "slot_code": "G3",
+        "venue": "L-206"
+      },
+      "lab": null
+    }
+  },
+  "LAL621": {
+    "status": "declared",
+    "instructor": "Dr. Rekha Ravindran",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "L-208"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL622": {
+    "status": "declared",
+    "instructor": "Dr. Rekha Ravindran",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "L-204"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL721": {
+    "status": "declared",
+    "instructor": "Dr. Rekha Ravindran",
+    "venue": {
+      "lecture": {
+        "slot_code": "L",
+        "venue": "L-102"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL722": {
+    "status": "declared",
+    "instructor": "Dr. Rekha Ravindran",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "L-203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL731": {
+    "status": "declared",
+    "instructor": "Dr. Anindita Ghosh",
+    "venue": {
+      "lecture": {
+        "slot_code": "I",
+        "venue": "SD-2 202/203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL732": {
+    "status": "declared",
+    "instructor": "Dr. Anindita Ghosh",
+    "venue": {
+      "lecture": {
+        "slot_code": "M",
+        "venue": "SD-2 206/207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL734": {
+    "status": "declared",
+    "instructor": "Dr. Eslavath Rajkumar",
+    "venue": {
+      "lecture": {
+        "slot_code": "J",
+        "venue": "SD-2 202/203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAL735": {
+    "status": "declared",
+    "instructor": "Dr. Eslavath Rajkumar",
+    "venue": {
+      "lecture": {
+        "slot_code": "K",
+        "venue": "SD-2 202/203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAN102": {
+    "status": "confirmed",
+    "instructor": "Dr. Ritika Verma",
+    "venue": {
+      "lecture": {
+        "slot_code": "H1",
+        "venue": "L-209(LH300)"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAT795": {
+    "status": "confirmed",
+    "instructor": "DPGC_LA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "LAT899": {
+    "status": "confirmed",
+    "instructor": "DPGC_LA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MA799": {
+    "status": "confirmed",
+    "instructor": "DPGC_MA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MAL010": {
+    "status": "declared",
+    "instructor": "Dr. Anurag Singh",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "SD-1 110/111"
+      },
+      "tutorial": {
+        "slot_code": "E1",
+        "venue": "SD-1 110/111"
+      },
+      "lab": null
+    }
+  },
+  "MAL100": {
+    "status": "confirmed",
+    "instructor": "Dr. Swati Yadav",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "L-209(LH300)"
+      },
+      "tutorial": {
+        "batches": [
+          {
+            "slot_code": "E1",
+            "venue": "Batch-1 L-201"
+          },
+          {
+            "raw": "Batch-2 L-202"
+          },
+          {
+            "raw": "Batch -3 L205"
+          },
+          {
+            "raw": "Batch -4 L-206"
+          },
+          {
+            "raw": "Batch -5 L-207"
+          },
+          {
+            "raw": "Batch6 L-208"
+          }
+        ]
+      },
+      "lab": null
+    }
+  },
+  "MAL401": {
+    "status": "confirmed",
+    "instructor": "Dr. Avijit Pal",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "SD-2 202/203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MAL402": {
+    "status": "confirmed",
+    "instructor": "Dr. Asrifa Sultana",
+    "venue": {
+      "lecture": {
+        "slot_code": "F",
+        "venue": "L-203"
+      },
+      "tutorial": {
+        "slot_code": "X",
+        "venue": "L-203"
+      },
+      "lab": null
+    }
+  },
+  "MAL404": {
+    "status": "confirmed",
+    "instructor": "Dr. Raj Kumar Mistri",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "SD-2 202/203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MAL511": {
+    "status": "declared",
+    "instructor": "Dr. Raj Kumar Mistri",
+    "venue": {
+      "lecture": {
+        "slot_code": "I",
+        "venue": "SD-2 206/207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MAL512": {
+    "status": "declared",
+    "instructor": "Dr. Pawan Kumar Mishra",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "SD-2 206/207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MAL521": {
+    "status": "declared",
+    "instructor": "Dr. Bharat Talwar",
+    "venue": {
+      "lecture": {
+        "slot_code": "J",
+        "venue": "SD-2 206/207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MAL600": {
+    "status": "declared",
+    "instructor": "Dr. Arnab Patra",
+    "venue": {
+      "lecture": {
+        "slot_code": "K",
+        "venue": "SD-2 206/207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MAL601": {
+    "status": "declared",
+    "instructor": "Dr. Avijit Pal",
+    "venue": {
+      "lecture": {
+        "slot_code": "M",
+        "venue": "L-103"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MAL603": {
+    "status": "declared",
+    "instructor": "Dr. Kuldeep Kumar kataria",
+    "venue": {
+      "lecture": {
+        "slot_code": "G",
+        "venue": "SD-2 202/203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MAT895": {
+    "status": "confirmed",
+    "instructor": "DPGC_MA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MAT899": {
+    "status": "confirmed",
+    "instructor": "DPGC_MA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ME499": {
+    "status": "confirmed",
+    "instructor": "DUGC_ME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL211": {
+    "status": "confirmed",
+    "instructor": "Dr. Sampad Laha",
+    "venue": {
+      "lecture": {
+        "slot_code": "A12",
+        "venue": "L-105"
+      },
+      "tutorial": {
+        "slot_code": "A3",
+        "venue": "L-105"
+      },
+      "lab": null
+    }
+  },
+  "MEL313/ME213": {
+    "status": "confirmed",
+    "instructor": "Dr. Udayraj",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "L-101"
+      },
+      "tutorial": {
+        "slot_code": "X",
+        "venue": "L-101"
+      },
+      "lab": null
+    }
+  },
+  "MEL351": {
+    "status": "confirmed",
+    "instructor": "Dr. Purnendu Das",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "L-201"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEP371": {
+    "status": "confirmed",
+    "instructor": "Dr. Udayraj",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "O",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "MEP381": {
+    "status": "confirmed",
+    "instructor": "Dr. Rahul Jain",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "Q",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "MET799": {
+    "status": "confirmed",
+    "instructor": "DPGC_ME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "ME799": {
+    "status": "confirmed",
+    "instructor": "DPGC_ME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MET895": {
+    "status": "confirmed",
+    "instructor": "DPGC_ME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MET899": {
+    "status": "confirmed",
+    "instructor": "DPGC_ME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL414/ME514": {
+    "status": "declared",
+    "instructor": "Dr. Pravesh C Shukla",
+    "venue": {
+      "lecture": {
+        "slot_code": "M",
+        "venue": "L-104"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL554": {
+    "status": "declared",
+    "instructor": "Dr. Purnendu Das",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "L-102"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL502": {
+    "status": "declared",
+    "instructor": "Dr. Rahul Jain",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "L-202"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL617/ME613": {
+    "status": "declared",
+    "instructor": "Dr. Vijay S Duryodhan",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "L-207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL624": {
+    "status": "declared",
+    "instructor": "Dr. Vijay Shantaram Duryodhan, Dr. Udayraj",
+    "venue": {
+      "lecture": {
+        "slot_code": "L",
+        "venue": "L-203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL636": {
+    "status": "declared",
+    "instructor": "Dr. Ganesh Kolappan Geeth",
+    "venue": {
+      "lecture": {
+        "slot_code": "M",
+        "venue": "L-102"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL655/ME652": {
+    "status": "declared",
+    "instructor": "Prof. Soumya Gangopadhyay",
+    "venue": {
+      "lecture": {
+        "slot_code": "L",
+        "venue": "L-205"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL652": {
+    "status": "declared",
+    "instructor": "Dr. Kaushik Bandyopadhyay",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "ED-2 201/202"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL659/ME659": {
+    "status": "declared",
+    "instructor": "Dr. Jose Immanuel R",
+    "venue": {
+      "lecture": {
+        "slot_code": "K",
+        "venue": "ED-2 212/213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL631": {
+    "status": "confirmed",
+    "instructor": "Dr. Anshul Faye",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "ED-2 206/207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL501": {
+    "status": "confirmed",
+    "instructor": "Dr. Balkrishna Mehta, Dr. Ganesh Kolappan Geetha",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "ED-2 206/207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL611": {
+    "status": "confirmed",
+    "instructor": "Dr. Balkrishna Mehta",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "ED-2 212/213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL612": {
+    "status": "confirmed",
+    "instructor": "Dr. Pravesh C Shukla",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "L-205"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MEL231": {
+    "status": "confirmed",
+    "instructor": "Dr. Yogesh Pratap Singh",
+    "venue": {
+      "lecture": {
+        "slot_code": "D12",
+        "venue": "L-205"
+      },
+      "tutorial": {
+        "slot_code": "D3",
+        "venue": "L-205"
+      },
+      "lab": null
+    }
+  },
+  "MEL333/ME334": {
+    "status": "confirmed",
+    "instructor": "Dr. Anshul Faye",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "ED-2 206/207"
+      },
+      "tutorial": {
+        "slot_code": "D3",
+        "venue": "ED-2 206/207"
+      },
+      "lab": null
+    }
+  },
+  "MEL251": {
+    "status": "confirmed",
+    "instructor": "Dr. Kaushik Bandyopadhyay",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "L-105"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML201": {
+    "status": "confirmed",
+    "instructor": "Dr. Ashutosh Kumar",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "ED-2 201/202"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML202": {
+    "status": "confirmed",
+    "instructor": "Dr. Arvind Singh",
+    "venue": {
+      "lecture": {
+        "slot_code": "D",
+        "venue": "L-207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML204/ME151": {
+    "status": "confirmed",
+    "instructor": "Dr. Nithin B",
+    "venue": {
+      "lecture": {
+        "slot_code": "F",
+        "venue": "L-205"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML205": {
+    "status": "confirmed",
+    "instructor": "Dr. Shobhit Pratap Singh",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "L-201"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML301": {
+    "status": "confirmed",
+    "instructor": "Dr. Milan Kumar Jena",
+    "venue": {
+      "lecture": {
+        "slot_code": "D",
+        "venue": "L-208"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML302": {
+    "status": "confirmed",
+    "instructor": "Dr. Anirban Dasgupta",
+    "venue": {
+      "lecture": {
+        "slot_code": "C",
+        "venue": "L-202"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML303": {
+    "status": "confirmed",
+    "instructor": "Dr. Sanjib Banerjee",
+    "venue": {
+      "lecture": {
+        "slot_code": "F",
+        "venue": "SD-1 212/213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MMP301": {
+    "status": "confirmed",
+    "instructor": "Dr. Milan Kumar Jena",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "W12",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "MMP302": {
+    "status": "confirmed",
+    "instructor": "Dr. Yagnesh Shadangi, Dr. Nithin B",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "Q12",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "MMP303": {
+    "status": "confirmed",
+    "instructor": "Dr. Nithin B, Dr. Yagnesh Shadangi",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "R",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "MML501": {
+    "status": "confirmed",
+    "instructor": "Dr. Yagnesh Shadangi and Dr. Nithin B.",
+    "venue": {
+      "lecture": {
+        "slot_code": "G",
+        "venue": "ED-2 212/213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML502": {
+    "status": "confirmed",
+    "instructor": "Dr. Ashutosh Kumar and Dr. Shobhit Pratap Singh",
+    "venue": {
+      "lecture": {
+        "slot_code": "H",
+        "venue": "ED-2 212/213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML504": {
+    "status": "confirmed",
+    "instructor": "Dr. Amit Kumar Mishra",
+    "venue": {
+      "lecture": {
+        "slot_code": "I",
+        "venue": "L-203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MMP510": {
+    "status": "confirmed",
+    "instructor": "Dr. Ashutosh Kumar and Dr. Amit Kumar Mishra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "W",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "MMT799": {
+    "status": "confirmed",
+    "instructor": "DPGC_MSME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MMT895": {
+    "status": "confirmed",
+    "instructor": "DPGC_MSME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MMT899": {
+    "status": "confirmed",
+    "instructor": "DPGC_MSME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML558": {
+    "status": "declared",
+    "instructor": "Dr. Milan Kumar Jena",
+    "venue": {
+      "lecture": {
+        "slot_code": "K",
+        "venue": "ED-2 201/202"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML559": {
+    "status": "declared",
+    "instructor": "Dr. Yagnesh Shadangi",
+    "venue": {
+      "lecture": {
+        "slot_code": "M",
+        "venue": "ED-2 206/207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML560": {
+    "status": "declared",
+    "instructor": "Dr. Amit Kumar Mishra",
+    "venue": {
+      "lecture": {
+        "slot_code": "L",
+        "venue": "L-207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MML562": {
+    "status": "declared",
+    "instructor": "Dr. Arvind Singh",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "L-204"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MT799": {
+    "status": "confirmed",
+    "instructor": "DPGC_MT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MTT895": {
+    "status": "confirmed",
+    "instructor": "DPGC_MT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MTL201/MT201": {
+    "status": "confirmed",
+    "instructor": "Dr. Ashish Kumar Sahu",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "ED-1 207/208"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "O23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "MTL203": {
+    "status": "confirmed",
+    "instructor": "Dr Saikat Sahoo, Dr. Kedarisetty Siddhardha",
+    "venue": {
+      "lecture": {
+        "slot_code": "F",
+        "venue": "ED-1 207/208"
+      },
+      "tutorial": {
+        "slot_code": "X",
+        "venue": "ED-1 207/208"
+      },
+      "lab": null
+    }
+  },
+  "MTL301": {
+    "status": "confirmed",
+    "instructor": "Dr. Saikat Sahoo",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "L-206"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MTL501": {
+    "status": "confirmed",
+    "instructor": "Dr Saikat Sahoo, Dr. Ashish Kumar Sahu",
+    "venue": {
+      "lecture": {
+        "slot_code": "C12",
+        "venue": "L-205"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "W23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "MTL561/MT561": {
+    "status": "declared",
+    "instructor": "Dr. Kedarisetty Siddhardha",
+    "venue": {
+      "lecture": {
+        "slot_code": "I",
+        "venue": "L-205"
+      },
+      "tutorial": null,
+      "lab": {
+        "slot_code": "V23",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "MTQ401": {
+    "status": "confirmed",
+    "instructor": "DUGC_MT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "V",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "MTT799": {
+    "status": "confirmed",
+    "instructor": "DPGC_MT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "MTT899": {
+    "status": "confirmed",
+    "instructor": "DPGC_MT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PH799": {
+    "status": "confirmed",
+    "instructor": "DPGC_PH",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHL010": {
+    "status": "confirmed",
+    "instructor": "Dr. Sabyasachi Ghosh, Dr. Ravi Kashikar",
+    "venue": {
+      "lecture": {
+        "slot_code": "I",
+        "venue": "SD-1 110/111"
+      },
+      "tutorial": {
+        "slot_code": "E3",
+        "venue": "SD-1 110/111"
+      },
+      "lab": null
+    }
+  },
+  "PHP011": {
+    "status": "confirmed",
+    "instructor": "Dr. Dhruv Pratap Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "W",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "PHL101": {
+    "status": "confirmed",
+    "instructor": "Dr. Mahavir Sharma, Dr. Praveen Kumar",
+    "venue": {
+      "lecture": {
+        "slot_code": "G",
+        "venue": "L-209(LH300)"
+      },
+      "tutorial": {
+        "batches": [
+          {
+            "slot_code": "E2",
+            "venue": "Batch-1 L-201"
+          },
+          {
+            "raw": "Batch-2 L-202"
+          },
+          {
+            "raw": "Batch -3 L-205"
+          },
+          {
+            "raw": "Batch -4 L-206"
+          },
+          {
+            "raw": "Batch -5 L-207"
+          },
+          {
+            "raw": "Batch-6 L-208"
+          }
+        ]
+      },
+      "lab": null
+    }
+  },
+  "PHL403": {
+    "status": "confirmed",
+    "instructor": "Dr. Sudhanwa Patra",
+    "venue": {
+      "lecture": {
+        "slot_code": "F",
+        "venue": "SD-2 202/203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHL404": {
+    "status": "confirmed",
+    "instructor": "Dr. Anjali Chaudhary",
+    "venue": {
+      "lecture": {
+        "slot_code": "I",
+        "venue": "L-207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHL501": {
+    "status": "confirmed",
+    "instructor": "Dr. Dhruv Pratap Singh",
+    "venue": {
+      "lecture": {
+        "slot_code": "A",
+        "venue": "SD-2 202/203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHL502": {
+    "status": "confirmed",
+    "instructor": "Dr. Sesha Pavan Kumar Vempati",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "SD-1 208/209"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHL601": {
+    "status": "declared",
+    "instructor": "Dr. Ravi Kashikar",
+    "venue": {
+      "lecture": {
+        "slot_code": "L",
+        "venue": "L-201"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHL602": {
+    "status": "declared",
+    "instructor": "Dr. Mahavir Sharma",
+    "venue": {
+      "lecture": {
+        "slot_code": "M",
+        "venue": "SD-2 202/203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHL603": {
+    "status": "declared",
+    "instructor": "Dr. Sabyasachi Ghosh",
+    "venue": {
+      "lecture": {
+        "slot_code": "F",
+        "venue": "SD-2 206/207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHL609": {
+    "status": "declared",
+    "instructor": "Dr. Sudhanwa Patra",
+    "venue": {
+      "lecture": {
+        "slot_code": "E",
+        "venue": "SD-1 212/213"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHL612": {
+    "status": "declared",
+    "instructor": "Dr. Avijit Saha",
+    "venue": {
+      "lecture": {
+        "slot_code": "G",
+        "venue": "SD-2 206/207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHL613": {
+    "status": "declared",
+    "instructor": "Dr. Bhaskar Ghawri",
+    "venue": {
+      "lecture": {
+        "slot_code": "B",
+        "venue": "SD-2 206/207"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHP102": {
+    "status": "confirmed",
+    "instructor": "Dr. Avijit Saha",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "slot_code": "OWQSU",
+        "venue": "DEPT"
+      }
+    }
+  },
+  "PHL505": {
+    "status": "confirmed",
+    "instructor": "Dr. Praveen Kumar",
+    "venue": {
+      "lecture": {
+        "slot_code": "D",
+        "venue": "L-203"
+      },
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHP506": {
+    "status": "confirmed",
+    "instructor": "Dr. Bhaskar Ghawri",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": {
+        "batches": [
+          {
+            "raw": "W"
+          },
+          {
+            "slot_code": "S",
+            "venue": "DEPT"
+          }
+        ]
+      }
+    }
+  },
+  "PHT699": {
+    "status": "confirmed",
+    "instructor": "DPGC_PH",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHT895": {
+    "status": "confirmed",
+    "instructor": "DPGC_PH",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  },
+  "PHT899": {
+    "status": "confirmed",
+    "instructor": "DPGC_PH",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    }
+  }
+}
